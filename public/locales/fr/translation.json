@@ -1,0 +1,32 @@
+{
+    "current": {
+      "welcome": "Bienvenue sur"
+    },
+
+    "navbar": {
+      "home": "Accueil",
+      "about": "A propos",
+      "solution": "Solutions",
+      "school": "Ecole",
+      "contact": "Contact",
+      "signIn": "Se connecter",
+      "signUp": "Inscription",
+      "mode": "Mode sombre"
+    },
+  
+    "banner": {
+      "title1": "Anticipez les",
+      "title2": "épidémies, protégez ",
+      "title3": "votre",
+      "title4": "communauté",
+      "circleText" : "Gérez l’épidémie avant qu’elle ne vous gère - protégez votre communauté.",
+      "p1": "Sentinel est une solution innovante de gestion d’épidémies, conçue pour fournir des données en temps réel, analyser les tendances et anticiper la propagation des maladies. Grâce à une interface intuitive et des outils avancés, restez toujours un pas en avance face aux crises sanitaires.",
+      "b1": "Explorez Sentinel space",
+      "p2": "Avec Sentinel, accédez à des statistiques détaillées, cartographiez les foyers d’infection et optimisez la gestion des ressources.",
+      "b2T1" : "A propos de sentinel",
+      "b2P2" : "Avec Sentinel, accédez à des statistiques détaillées, cartographiez les foyers d’infection et optimisez la gestion des ressources. Nos algorithmes intelligents permettent une analyse rapide et efficace des données pour mieux prévenir et contrôler les épidémies.",
+      "b2P3" : "Avec Sentinel, accédez à des statistiques détaillées, cartographiez les foyers d’infection et optimisez la gestion des ressources. Nos algorithmes intelligents permettent une analyse rapide et efficace des données pour mieux prévenir et contrôler les épidémies."
+
+      
+    }
+}

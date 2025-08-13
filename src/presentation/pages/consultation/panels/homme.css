@@ -1,0 +1,168 @@
+.anime-accordion-box > .container {
+    max-width: 1600px !important;
+    padding: 0 !important;
+  }
+  
+  .anime-accordion-box .top {
+    margin-top: 1em;
+    margin-bottom: 1em;
+  }
+  
+  .anime-accordion-box .bottom > .left > ul,
+  .anime-accordion-box .bottom > .right > ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  
+  .anime-accordion-box .bottom > .left > ul > li,
+  .anime-accordion-box .bottom > .right > ul > li {
+    background: #161945;
+    margin: 0 0 0.5em;
+  }
+  
+  .anime-accordion-box .bottom > .left > ul > li .option,
+  .anime-accordion-box .bottom > .right > ul > li .option {
+    display: flex;
+    align-items: center;
+    padding: 10px 15px;
+    cursor: pointer;
+  }
+  
+  .anime-accordion-box .bottom > .left > ul > li .option-icon,
+  .anime-accordion-box .bottom > .right > ul > li .option-icon {
+    width: 32px;
+    height: 32px;
+    overflow: hidden;
+    margin-right: 0.5em;
+    flex-shrink: 0;
+    border-radius: 50%;
+    padding: 0;
+    background: #40428c;
+  }
+  
+  @media (max-width: 400px) {
+    .anime-accordion-box .bottom > .left > ul > li .option-icon,
+    .anime-accordion-box .bottom > .right > ul > li .option-icon {
+      width: 56px;
+      height: 56px;
+    }
+  }
+  
+  .anime-accordion-box .bottom > .left > ul > li .option-icon img,
+  .anime-accordion-box .bottom > .right > ul > li .option-icon img {
+    width: 100%;
+    height: 100%;
+  }
+  
+  .anime-accordion-box .bottom > .left > ul > li .option-content,
+  .anime-accordion-box .bottom > .right > ul > li .option-content {
+    font-size: 90%;
+    font-weight: 700;
+    line-height: 1.1;
+    font-family: "Roboto Bold", Helvetica, Arial, Geneva, sans-serif;
+    color: #fff;
+    text-transform: uppercase;
+  }
+  
+  .anime-accordion-box .bottom > .left > ul > li .more-content,
+  .anime-accordion-box .bottom > .right > ul > li .more-content {
+    display: none;
+    padding: 1em;
+  }
+  
+  .anime-accordion-box .bottom > .left > ul > li .more-content ul,
+  .anime-accordion-box .bottom > .right > ul > li .more-content ul {
+    margin: 0;
+  }
+  
+  .anime-accordion-box .bottom > .left > ul > li.active .option,
+  .anime-accordion-box .bottom > .right > ul > li.active .option {
+    position: relative;
+    background: #000;
+  }
+  
+  .anime-accordion-box .bottom > .left > ul > li.active .option-icon,
+  .anime-accordion-box .bottom > .right > ul > li.active .option-icon {
+    background: #000;
+  }
+  
+  .anime-accordion-box .bottom > .left > ul > li.active .option:before,
+  .anime-accordion-box .bottom > .right > ul > li.active .option:before {
+    position: absolute;
+    display: block;
+    content: "";
+    bottom: 0;
+    left: 50%;
+    margin-left: -1em;
+    width: 0;
+    height: 0;
+    border-style: solid;
+    border-width: 0 1em 1em;
+    border-color: transparent transparent #c2c2c2 transparent;
+  }
+  
+  .anime-accordion-box .bottom > .left > ul > li.active .more-content,
+  .anime-accordion-box .bottom > .right > ul > li.active .more-content {
+    display: block;
+    background: #c2c2c2;
+  }
+  
+  .anime-accordion-box .bottom > .left > ul > li.fade,
+  .anime-accordion-box .bottom > .right > ul > li.fade {
+    opacity: 0.3;
+  }
+  
+  .anime-accordion-box .bottom > .center {
+    display: flex;
+    justify-content: center;
+  }
+  
+  @media (max-width: 768px) {
+    .anime-accordion-box .bottom > .center .person {
+      display: none;
+    }
+  }
+  
+  .anime-accordion-box .bottom > .center .person img {
+    max-width: 100%;
+  }
+  
+  .anime-accordion-box .bottom > .center .person-body {
+    position: relative;
+  }
+  
+  .anime-accordion-box .bottom > .center .person-body .canvas-ico {
+    position: absolute;
+    display: block;
+    width: 24px;
+    height: 24px;
+    margin-left: -20px;
+    margin-top: -20px;
+    overflow: hidden;
+    cursor: pointer;
+  }
+  .anime-accordion-box .bottom > .center .person-body .canvas-ico.active {
+    box-shadow: 0 0 0 0 rgba(0, 0, 0, 1);
+    transform: scale(1);
+    animation: pulse 2s infinite;
+    border-radius: 50%;
+  }
+  
+  @keyframes pulse {
+    0% {
+      transform: scale(0.95);
+      box-shadow: 0 0 0 0 rgba(0, 0, 0, 0.7);
+    }
+  
+    70% {
+      transform: scale(1);
+      box-shadow: 0 0 0 10px rgba(0, 0, 0, 0);
+    }
+  
+    100% {
+      transform: scale(0.95);
+      box-shadow: 0 0 0 0 rgba(0, 0, 0, 0);
+    }
+  }
+  

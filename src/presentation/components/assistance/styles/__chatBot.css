@@ -1,0 +1,88 @@
+.chatbot-conntent {
+  border-radius: 25px;
+}
+
+.react-chatbot-kit-chat-container {
+  position: fixed;
+  width: 300px;
+  height: 500px;
+  z-index: 10;
+  left: 10px;
+  border-radius: 15px;
+  box-shadow: 0px 5px 10px rgba(0, 0, 0, 0.2);
+  background-color: var(--fillInput);
+  overflow: hidden;
+}
+
+.react-chatbot-kit-chat-input {
+  outline: none;
+  color: #333;
+  font-family: "Poppins";
+  background-color: #fff;
+}
+
+.react-chatbot-kit-chat-input::placeholder {
+  color: #333;
+}
+
+.react-chatbot-kit-chat-container {
+  overflow-x: none;
+}
+
+.main-container-chatbot {
+  z-index: 7;
+  position: fixed;
+  bottom: 30px;
+  left: 30px;
+  border-radius: 20px 20px 0px 0px;
+  z-index: 999;
+}
+
+.react-chatbot-kit-chat-message-container {
+  background-color: #fff;
+  overflow-y: auto;
+}
+
+.react-chatbot-kit-chat-bot-message {
+  background-color: #fff;
+}
+
+.close-chat {
+  display: none;
+}
+
+.hidden-chat .chatbot-conntent {
+  display: none;
+}
+
+.hidden-chat {
+  width: 100px;
+  height: 50px;
+  border-radius: 40px;
+  bottom: 30px;
+}
+
+.iconsChat {
+  display: none;
+}
+
+.hidden-chat .iconsChat {
+  display: flex;
+  width: 50px;
+  height: 100%;
+  font-size: 13px;
+  border-radius: 10px;
+  background-color: #9105a36d;
+  backdrop-filter: blur(10px);
+  cursor: pointer;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  padding: 2px;
+  transition: 0.4s;
+}
+
+.hidden-chat .iconsChat:hover {
+  transform: scale(1.1) rotate(-5deg);
+  box-shadow: 7px 10px 10px rgba(0, 0, 0, 0.3);
+}

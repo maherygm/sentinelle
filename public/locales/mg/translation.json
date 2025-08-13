@@ -1,0 +1,29 @@
+{
+    "current": {
+      "welcome": "Tongasoa eto amin'ny"
+    },
+
+    "navbar": {
+      "home": "Fandraisana",
+      "about": "Momba",
+      "solution": "toro-hevitra",
+      "school": "Sekoly",
+      "contact": "Hiantso",
+      "signIn": "Hiditra",
+      "signUp": "Hisoratra anarana",
+      "mode": "Maizina"
+    },
+
+    "banner": {
+      "title1": "Mialohalàlana",
+      "title2": "aretina miparitaka, arovy ",
+      "title3": "ny",
+      "title4": "fiarahamoninao",
+      "circleText": "Tantano ny fipoahana alohan'ny hitantanany anao - arovy ny vondrom-piarahamoninao.",
+      "p1": "Sentinel dia vahaolana manavao amin'ny fitantanana areti-mifindra, natao hanomezana angon-drakitra amin'ny fotoana tena izy, hanadihady fironana ary hamantatra mialoha ny fiparitahan’ny aretina. Miaraka amin'ny interface tsotra sy fitaovana mandroso, mijanòna hatrany ho iray dingana mialoha amin’ny krizy ara-pahasalamana.",
+      "b1": "Hijery ny Sentinel space",
+      "p2": "Miaraka amin'ny Sentinel, miditra amin'ny antontanisa amin'ny an-tsipiriany, mamolavola sarintany amin’ny faritra ahiana ary manatsara ny fitantanana loharano."
+    }
+
+  }
+  

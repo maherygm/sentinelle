@@ -1,0 +1,28 @@
+{
+    "current": {
+      "welcome": "welcome in"
+    },
+
+    "navbar": {
+      "home": "Home",
+      "about": "About",
+      "solution": "Solutions",
+      "school": "School",
+      "contact": "Contact",
+      "signIn": "Sign In",
+      "signUp": "Sign Up",
+      "mode": "Dark mode"
+    },
+  
+    "banner": {
+      "title1": "Anticipate",
+      "title2": "epidemics, protect ",
+      "title3": "your",
+      "title4": "community",
+      "circleText": "Manage the outbreak before it manages you - protect your community.",
+      "p1": "Sentinel is an innovative epidemic management solution designed to provide real-time data, analyze trends, and anticipate disease outbreaks. With an intuitive interface and advanced tools, stay one step ahead of health crises.",
+      "b1": "Explore Sentinel space",
+      "p2": "With Sentinel, access detailed statistics, map infection hotspots, and optimize resource management."
+    }
+
+  }
